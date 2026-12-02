@@ -1,82 +1,77 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-GJ8NNXBM1Z"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-GJ8NNXBM1Z');
-    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blog | SJT Digital</title>
-    <meta name="description" content="Insights and articles from SJT Digital.">
-    <meta name="author" content="Simon Taylor">
-    <link rel="stylesheet" href="assets/style.css">
+    <meta http-equiv="refresh" content="0; url=https://sjtdigital.com/">
+    <link rel="canonical" href="https://sjtdigital.com/">
+    <title>SJT Digital</title>
+    <meta name="description" content="SJT Digital. AI product and engineering leadership for private equity portfolios.">
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        :root {
+            --bg:     #FAF8F3;
+            --gold:   #B07D2B;
+            --white:  #1D1B18;
+            --gray-1: #5E594F;
+        }
+
+        body {
+            font-family: 'Instrument Sans', system-ui, -apple-system, sans-serif;
+            background: var(--bg);
+            color: var(--white);
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        p {
+            color: var(--gray-1);
+            font-weight: 300;
+            margin-bottom: 1.5rem;
+        }
+
+        a {
+            color: var(--gold);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        a:hover { text-decoration: underline; }
+    
+/* ---- New brand preview overrides ---- */
+
+h1, h2, h3, .hero h1 { font-family: "Newsreader", Georgia, serif !important; font-weight: 400 !important; letter-spacing: -0.015em !important; }
+.fact-num { font-family: "Newsreader", Georgia, serif !important; font-weight: 400; }
+.overline, .section-label { font-weight: 500 !important; letter-spacing: 0.09em !important; }
+.hero-sub { font-weight: 400 !important; }
+/* Buttons: ink, never a filled accent */
+.btn { background: #1D1B18 !important; color: #FAF8F3 !important; border-radius: 999px !important; font-weight: 500 !important; }
+/* Logo */
+.nav-logo svg, .nav-logo img { height: 34px; width: auto; display: block; }
+.header-content h1 img { height: 28px; width: auto; display: block; }
+@media (max-width: 520px) { .nav-logo svg, .nav-logo img, .header-content h1 img { height: 24px; } .nav-links { gap: 1rem !important; } .nav-links a { font-size: 0.8rem; } .footer-links { flex-wrap: wrap; gap: 0.75rem 1.5rem !important; } }
+#preview-flag { position: fixed; left: 14px; bottom: 14px; z-index: 999; font: 12px/1.3 system-ui, sans-serif; background: #1D1B18; color: #FAF8F3; padding: 7px 12px; border-radius: 999px; }
+</style>
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
 <link rel="alternate icon" type="image/png" href="/assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Instrument+Sans:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 </head>
+
 <body>
-    <header>
-        <div class="container header-content">
-            <h1><a href="/" style="text-decoration: none; color: inherit;"><img src="/assets/sjt-logo.svg" alt="SJT Digital." width="122" height="34"></a></h1>
-            <nav aria-label="Main navigation">
-                <a href="/">For investors</a>
-                <a href="/ai-enablement">For portfolio companies</a>
-                <a href="/#about">About</a>
-                <a href="blog.html">Blog</a>
-                <a href="contact.html">Contact</a>
-                <a href="tel:+447972377139" class="nav-phone">+44 7972 377139</a>
-            </nav>
-        </div>
-    </header>
-    <main class="container blog-list">
-        <div class="blog-post">
-            <h2><a href="ai-product-engineering-convergence.html" style="color: inherit; text-decoration: none;">The Great Convergence: Product, Engineering, and the Age of AI</a></h2>
-            <p class="blog-meta" style="color: var(--text-secondary);font-size:0.98rem;margin-top:-1rem;margin-bottom:2rem;">By Simon Taylor &middot; Published February 2026</p>
-            <p>For most of modern software history, product and engineering were separated by necessity. Product defined what should be built. Engineering determined how to build it. That assumption no longer holds.</p>
-            <p>Execution is becoming abundant. Judgement is not. How AI is shifting the constraint from engineering capacity to product thinking, and what this means for organisations.</p>
-            <p><a href="ai-product-engineering-convergence.html" style="color: var(--accent-primary);">Read more →</a></p>
-        </div>
-        <div class="blog-post">
-            <h2><a href="chat-transcripts-ai-bdd.html" style="color: inherit; text-decoration: none;">Chat Transcripts, AI, and BDD: Escaping the Feature Factory Trap</a></h2>
-            <p class="blog-meta" style="color: var(--text-secondary);font-size:0.98rem;margin-top:-1rem;margin-bottom:2rem;">By Simon Taylor &middot; Published February 2025</p>
-            <p>When I look back at some of the organisations I have worked in, especially larger ones in financial services, one pattern really stands out: the feature factory. You probably know the setup. Product is a silo. Engineering is a silo. QA is a silo. Work is passed down the line...</p>
-            <p>How to use meeting transcripts, AI, and Behaviour Driven Development to transform product development from a feature factory into collaborative, value-driven engineering.</p>
-            <p><a href="chat-transcripts-ai-bdd.html" style="color: var(--accent-primary);">Read more →</a></p>
-        </div>
-        <div class="blog-post">
-            <h2><a href="gdpr-compliant-rag-pipeline.html" style="color: inherit; text-decoration: none;">Case Study: Building a Fully Self Hosted, GDPR Compliant RAG Pipeline</a></h2>
-            <p class="blog-meta" style="color: var(--text-secondary);font-size:0.98rem;margin-top:-1rem;margin-bottom:2rem;">By Simon Taylor &middot; Published 18-8-2025</p>
-            <p>When I started working with this client group, the brief was straightforward. They wanted to see if historic support ticket data could be used to help their staff resolve new tickets more quickly. There were six years of history sitting in their systems, which meant a huge body of knowledge that was not being put to use.</p>
-            <p>There was one major catch. The tickets were full of personal and sensitive information. Under GDPR, sending any of that data to OpenAI or another cloud provider was a non-starter...</p>
-            <p><a href="gdpr-compliant-rag-pipeline.html" style="color: var(--accent-primary);">Read more →</a></p>
-        </div>
-        <div class="blog-post">
-            <h2><a href="cursor-gpt5-coding.html" style="color: inherit; text-decoration: none;">Back to Cursor: Testing GPT-5 for Coding</a></h2>
-            <p class="blog-meta" style="color:var(--text-secondary);font-size:0.98rem;margin-top:-1rem;margin-bottom:2rem;">By Simon Taylor &middot; Published 15-8-2025</p>
-            <p>A few weeks ago, I received an email from the Cursor team that made me stop what I was doing. For a short window of three or four days, GPT-5 would be free to use inside Cursor. I had already been curious about how GPT-5 would perform as a coding assistant, so this was the perfect opportunity to test it.</p>
-            <p>I wanted to see whether GPT-5 could work effectively inside a manually structured project, and whether the experience would be noticeably different from Kiro's Claude Sonnet 4 preview mode. The results were interesting...</p>
-            <p><a href="cursor-gpt5-coding.html" style="color: var(--accent-primary);">Read more →</a></p>
-        </div>
-        <div class="blog-post">
-            <h2><a href="kiro-amazon-ai-coding.html" style="color: inherit; text-decoration: none;">Kiro: Amazon's Quietly Brilliant Entry into AI-Assisted Coding</a></h2>
-            <p class="blog-meta" style="color:var(--text-secondary);font-size:0.98rem;margin-top:-1rem;margin-bottom:2rem;">By Simon Taylor &middot; Published 17-7-2025</p>
-            <p>As someone who regularly experiments with new AI tooling, I was curious to see how Kiro compares to more established options. I'd been a long-time Cursor user - drawn to its deeper AI integration and workflow support - but recent pricing changes made me reconsider.</p>
-            <p>Kiro had just launched, it was free to use during preview, and it promised a more structured, spec-driven development experience powered by Claude Sonnet 4.0 / 3.7. That was more than enough reason to take it for a spin...</p>
-            <p><a href="kiro-amazon-ai-coding.html" style="color: var(--accent-primary);">Read more →</a></p>
-        </div>
-    </main>
-    <footer>
-        &copy; <script>document.write(new Date().getFullYear())</script> SJT Digital. All rights reserved.
-        <span style="margin-left: 1rem;">
-            <a href="privacy-policy.html" style="color: var(--text-muted); font-size: 0.875rem;">Privacy Policy</a>
-        </span>
-    </footer>
+    <div>
+        <p>This page has moved.</p>
+        <p><a href="https://sjtdigital.com/">Continue to sjtdigital.com</a></p>
+    </div>
+    <script>window.location.replace("https://sjtdigital.com/");</script>
 </body>
+
 </html>
